@@ -117,6 +117,46 @@
         .custom-scrollbar::-webkit-scrollbar-thumb:hover {
             background: rgba(255, 255, 255, 0.4);
         }
+
+        /* Medal Watermark Golden Glow Effect */
+        .medal-watermark {
+            color: #475569;
+            opacity: 0.22;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            filter: drop-shadow(0 0 0 rgba(251, 191, 36, 0));
+        }
+        .group:hover .medal-watermark {
+            opacity: 1;
+            transform: scale(1.06);
+            filter: drop-shadow(0 0 18px rgba(251, 191, 36, 0.75)) drop-shadow(0 0 36px rgba(245, 158, 11, 0.45));
+        }
+        .medal-watermark .medal-ribbon {
+            fill: currentColor;
+            transition: fill 0.4s ease;
+        }
+        .medal-watermark .medal-disc {
+            fill: currentColor;
+            transition: fill 0.4s ease;
+        }
+        .medal-watermark .medal-inner {
+            stroke: rgba(15, 23, 42, 0.5);
+            transition: stroke 0.4s ease;
+        }
+        .group:hover .medal-watermark .medal-ribbon {
+            fill: #c2410c;
+        }
+        .group:hover .medal-watermark .medal-ribbon-accent {
+            fill: #f97316;
+        }
+        .group:hover .medal-watermark .medal-disc {
+            fill: #fbbf24;
+        }
+        .group:hover .medal-watermark .medal-ring {
+            stroke: #fde68a;
+        }
+        .group:hover .medal-watermark .medal-inner {
+            stroke: #b45309;
+        }
     </style>
 </head>
 <body class="relative antialiased selection:bg-royal-500 selection:text-white bg-glassy-navy">
@@ -174,11 +214,11 @@
                 </h1>
                 
                 <p class="text-lg sm:text-xl lg:text-2xl text-royal-400 font-medium leading-snug">
-                    Mechanical Design Engineer | SOLIDWORKS Champion, CSWP, CSWPA-DT, CSWPA-SM, CSWPA-WD & CSWPA-SU Certified | Ex-Vice Chair ASME NUTECH | Ex-Intern PAC Kamra & Pakistan Railways
+                    Mechanical Design Engineer | SOLIDWORKS Champion, CSWP, CSWPA-DT, CSWPA-SM, CSWPA-WD &amp; CSWPA-SU Certified | President's Gold Medalist | Ex-Vice Chair ASME NUTECH
                 </p>
                 
                 <p class="text-base sm:text-lg text-slate-400 max-w-lg mx-auto md:mx-0 leading-relaxed">
-                    Mechanical Engineering graduate from NUTECH, SOLIDWORKS Champion, and certified CSWP, CSWPA-DT, CSWPA-SM, CSWPA-WD & CSWPA-SU. Currently at Cratus Technologies working on CAD design, cabinet modeling, and product development.
+                    Mechanical Design Engineer at Cratus Technologies, designing sheet metal enclosures including telecom cabinets, server boxes, and distribution boards, and preparing manufacturing drawings, laser-cutting DXFs, and BOMs. Mechanical Engineering graduate from NUTECH, awarded the President’s Gold Medal for ranking 1st in BSME.
                 </p>
                 
                 <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start pt-2">
@@ -195,11 +235,15 @@
                 <h2 class="text-2xl sm:text-3xl font-bold text-white mb-6">About Me</h2>
                 
                 <p class="text-slate-300 leading-relaxed mb-4 text-left md:text-center text-base sm:text-lg">
-                    After graduating in Mechanical Engineering from NUTECH, Islamabad with a CGPA of 3.84, I've built hands-on experience across design and manufacturing — from internships at PAC Kamra's Mirage Rebuild Factory and Pakistan Railways' CDL Workshop, to my current work at Cratus Technologies, where I focus on CAD designing, cabinet modeling, 3D printing, and product development.
+                    I am a Mechanical Design Engineer at Cratus Technologies, where I design sheet metal enclosures such as telecom cabinets, server boxes, and distribution boards, and take them from CAD model to manufacturing-ready drawings, laser-cutting DXF files, and BOMs. I also use 3D printing for prototyping and product development.
+                </p>
+                
+                <p class="text-slate-300 leading-relaxed mb-4 text-left md:text-center text-base sm:text-lg">
+                    I graduated in Mechanical Engineering from NUTECH, Islamabad with a CGPA of 3.84 and ranked 1st in my batch, which earned me the President's Gold Medal. Before Cratus, I gained hands-on experience through internships at PAC Kamra's Mirage Rebuild Factory and Pakistan Railways' CDL Workshop.
                 </p>
                 
                 <p class="text-slate-300 leading-relaxed text-left md:text-center text-base sm:text-lg">
-                    My project work reflects that same drive for precision — AGROBOT (FYP), an Autonomous Seed Sowing Machine, and an Automated Conveyor Belt System that placed 1st in Department and 2nd in University at ICAT 2025. Beyond the workshop, I've led as Vice Chair and President Advisor of the ASME NUTECH Chapter, and I'm now an Early Career ASME Member — always looking to bring precision design and real industry exposure to the next challenge.
+                    My capstone project, AGROBOT (an Autonomous Seed Sowing Machine), was awarded the Chairman BoG Gold Medal as the best mechanical engineering capstone project of my batch. My Automated Conveyor Belt System also placed 1st in Department and 2nd in University at ICAT 2025. I was part of the founding batch of the ASME NUTECH Chapter, where I served as Vice Chair and President Advisor, and I am now an Early Career ASME Member.
                 </p>
             </div>
         </section>
@@ -213,7 +257,37 @@
             </div>
             
             <div class="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
+
+                <!-- Cratus Technologies -->
+                <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
+                    <div class="flex flex-col md:flex-row justify-between items-start mb-6 gap-4">
+                        <div class="flex items-start gap-4 sm:gap-5 w-full md:w-auto">
+                            <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 bg-white rounded-xl shadow-sm border border-slate-100 flex items-center justify-center p-1 overflow-hidden">
+                                <img src="public/cratus.png" alt="Cratus Technologies" class="w-full h-full object-contain">
+                            </div>
+                            <div class="flex-1">
+                                <h3 class="text-xl sm:text-2xl font-bold text-white leading-tight">Cratus Technologies</h3>
+                                <p class="text-base sm:text-lg text-royal-400 font-medium">Mechanical Design Engineer | Jul 2026 – Present</p>
+                                <div class="flex flex-wrap gap-2 sm:gap-3 mt-1 text-xs sm:text-sm text-slate-400">
+                                    <span>A Brillanz Group Company</span>
+                                    <span class="hidden md:inline">|</span>
+                                    <span>Islamabad, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pl-0 md:pl-20 text-slate-300 text-sm sm:text-base space-y-3 leading-relaxed">
+                        <p>
+                            Cratus Technologies is Pakistan's largest manufacturer of smart theft-resistant telecom cabinets, holding over 95% market share in this segment. Its cabinets protect power equipment at telecom sites, and its customers include major telecom infrastructure companies such as EDOTCO, TAWAL, and Deodar Digital Infrastructure. Operating from a 100,000 sq. ft. facility in Islamabad, the company has also presented its products at MWC Barcelona in 2024 and 2025.
+                        </p>
+                        <p>
+                            As a Mechanical Design Engineer, I design sheet metal enclosures in SOLIDWORKS, including telecom cabinets, server boxes, and distribution boards. My work covers manufacturing drawings, laser-cutting-ready DXF files, and BOMs, along with 3D printing for prototyping and product development.
+                        </p>
+                    </div>
+                </div>
                 
+                <!-- PAC Kamra -->
                 <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
                     <div class="flex flex-col md:flex-row justify-between items-start mb-6 gap-4">
                         <div class="flex items-start gap-4 sm:gap-5 w-full md:w-auto">
@@ -248,6 +322,7 @@
                     </div>
                 </div>
 
+                <!-- Pakistan Railways -->
                 <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
                     <div class="flex flex-col md:flex-row justify-between items-start mb-6 gap-4">
                         <div class="flex items-start gap-4 sm:gap-5 w-full md:w-auto">
@@ -282,6 +357,7 @@
                     </div>
                 </div>
 
+                <!-- SOLIDWORKS -->
                 <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
                     <div class="flex flex-col md:flex-row justify-between items-start mb-6 gap-4">
                         <div class="flex items-start gap-4 sm:gap-5 w-full md:w-auto">
@@ -290,9 +366,9 @@
                             </div>
                             <div class="flex-1">
                                 <h3 class="text-xl sm:text-2xl font-bold text-white leading-tight">SOLIDWORKS</h3>
-                                <p class="text-base sm:text-lg text-royal-400 font-medium">3.5+ Years of Dedicated Experience</p>
+                                <p class="text-base sm:text-lg text-royal-400 font-medium">3+ Years of Dedicated Experience</p>
                                 <div class="flex flex-wrap gap-2 sm:gap-3 mt-1 text-xs sm:text-sm text-slate-400">
-                                    <span>CSWP, CSWPA-DT, CSWPA-SM, CSWPA-SU, CSWPA-WD & CSWA Certified | SOLIDWORKS Champion</span>
+                                    <span>CSWP, CSWPA-DT, CSWPA-SM, CSWPA-SU, CSWPA-WD &amp; CSWA Certified | SOLIDWORKS Champion</span>
                                 </div>
                             </div>
                         </div>
@@ -300,7 +376,7 @@
 
                     <div class="pl-0 md:pl-20 text-slate-300 text-sm sm:text-base">
                         <p class="mb-6 text-justify leading-relaxed">
-                            With over 3.5 years of dedicated experience, SOLIDWORKS serves as my primary engine for translating complex engineering concepts into highly accurate, manufacturable designs. Recognized as a SOLIDWORKS Champion by Dassault Systèmes — and holding the CSWP, CSWPA-DT, CSWPA-SM, CSWPA-SU, CSWPA-WD and CSWA credentials — my expertise spans advanced 3D CAD modeling, sheet metal design, Drawings & Tolerancing (GD&T), and intricate mechanical assemblies. At Cratus Technologies, I use SOLIDWORKS daily to design and model cabinets and sheet metal components, then carry those designs into 3D printing for rapid prototyping and product development — bridging the gap between concept and physical part. I've also leveraged it to drive projects like AGROBOT (Autonomous Seed Sowing Machine) and an Automated Conveyor Belt System. Whether refining a mechanism or preparing a design for print, I consistently use SOLIDWORKS to ensure precision, efficiency, and real-world viability.
+                            With over 3 years of dedicated experience, SOLIDWORKS is my primary tool for turning engineering concepts into accurate, manufacturable designs. Recognized as a SOLIDWORKS Champion by Dassault Systèmes, and holding the CSWP, CSWPA-DT, CSWPA-SM, CSWPA-SU, CSWPA-WD and CSWA credentials, my expertise spans 3D CAD modeling, sheet metal design, assemblies, and Drawings &amp; Tolerancing (GD&amp;T). At Cratus Technologies, I use it daily to design sheet metal enclosures, including telecom cabinets, server boxes, and distribution boards, produce manufacturing drawings, generate DXF files for laser cutting, and prepare BOMs, with 3D printing for prototypes and product development. Earlier, I used it to build my AGROBOT capstone and an Automated Conveyor Belt System. Whether I'm refining a mechanism or preparing a part for the laser, I rely on SOLIDWORKS for precision and real-world viability.
                         </p>
 
                         <button onclick="openGridGallery('solidworksGallery')" class="inline-flex items-center gap-2 text-sm sm:text-base font-bold text-royal-400 hover:text-royal-300 transition duration-300 underline underline-offset-4 decoration-royal-500/50 hover:decoration-royal-300 mb-6">
@@ -375,14 +451,31 @@
             <div class="text-center mb-12 sm:mb-16">
                 <h2 class="text-sm sm:text-base text-royal-400 font-semibold tracking-wide uppercase">Academic Background</h2>
                 <p class="mt-2 text-2xl sm:text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl">
-                    Education & Qualifications
+                    Education &amp; Qualifications
                 </p>
             </div>
 
             <div class="space-y-6 sm:space-y-8 max-w-5xl mx-auto">
                 
-                <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
-                    <div class="flex flex-col md:flex-row justify-between items-start gap-4">
+                <!-- BS Mechanical Engineering with President's Gold Medal & Hover Glow -->
+                <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-gold-400/40 transition duration-300 relative overflow-hidden group">
+                    <!-- Medal Watermark -->
+                    <div class="absolute bottom-2 right-4 sm:right-6 pointer-events-none select-none z-0">
+                        <svg class="w-20 h-20 sm:w-24 sm:h-24 medal-watermark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Ribbon -->
+                            <path class="medal-ribbon" d="M18 4H26L32 24H24L18 4Z"/>
+                            <path class="medal-ribbon" d="M46 4H38L32 24H40L46 4Z"/>
+                            <path class="medal-ribbon medal-ribbon-accent" d="M22 4H25L31 24H28L22 4Z"/>
+                            <path class="medal-ribbon medal-ribbon-accent" d="M42 4H39L33 24H36L42 4Z"/>
+                            <!-- Connector -->
+                            <rect class="medal-ribbon" x="26" y="23" width="12" height="4" rx="1"/>
+                            <!-- Medal Disc -->
+                            <circle class="medal-disc medal-ring" cx="32" cy="43" r="15" stroke="none" stroke-width="2"/>
+                            <circle class="medal-inner" cx="32" cy="43" r="11" fill="none" stroke-width="1.8" stroke-dasharray="2 1.5"/>
+                        </svg>
+                    </div>
+
+                    <div class="relative z-10 flex flex-col md:flex-row justify-between items-start gap-4">
                         <div class="flex items-start gap-4 sm:gap-5">
                             <div class="w-14 h-14 sm:w-16 sm:h-16 flex-shrink-0 bg-white rounded-xl shadow-sm border border-slate-100 flex items-center justify-center p-1 overflow-hidden">
                                 <img src="public/Nutech.png" alt="NUTECH" class="w-full h-full object-contain">
@@ -391,14 +484,25 @@
                                 <h3 class="text-xl sm:text-2xl font-bold text-white leading-tight">BS in Mechanical Engineering</h3>
                                 <p class="text-base sm:text-lg text-royal-400 font-medium">National University of Technology (NUTECH)</p>
                                 <p class="text-slate-400 text-sm mt-1">Islamabad, Pakistan • <span class="text-emerald-400 font-medium">CGPA: 3.84</span></p>
+                                <p class="text-sm sm:text-base font-semibold text-gold-400 mt-2 flex items-center gap-1.5">
+                                    <span class="text-lg leading-none">🏅</span>
+                                    <span>President's Gold Medal – 1st Position in BSME (Batch 2022–26)</span>
+                                </p>
+                                <div class="mt-3">
+                                    <button onclick="openProjectModal('presidentsMedal')" class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-royal-400 bg-royal-500/10 px-3 py-1.5 rounded-lg border border-royal-500/20 hover:bg-royal-500/20 transition hover:text-white">
+                                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                                        View Certificate
+                                    </button>
+                                </div>
                             </div>
                         </div>
                         <div class="mt-2 md:mt-0 w-full md:w-auto">
-                            <span class="inline-block px-4 py-2 bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-semibold rounded-lg border border-royal-500/20 w-fit">2022 - 2026</span>
+                            <span class="inline-block px-4 py-2 bg-navy-900/50 text-slate-300 text-xs sm:text-sm font-semibold rounded-lg border border-white/10 w-fit">2022 - 2026</span>
                         </div>
                     </div>
                 </div>
 
+                <!-- FSc -->
                 <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
                     <div class="flex flex-col md:flex-row justify-between items-start gap-4">
                         <div class="flex items-start gap-4 sm:gap-5">
@@ -417,6 +521,7 @@
                     </div>
                 </div>
 
+                <!-- Matric -->
                 <div class="glass-card p-6 sm:p-8 rounded-2xl shadow-lg hover:border-royal-500/30 transition duration-300">
                     <div class="flex flex-col md:flex-row justify-between items-start gap-4">
                         <div class="flex items-start gap-4 sm:gap-5">
@@ -442,7 +547,7 @@
             <div class="text-center mb-12 sm:mb-16">
                 <h2 class="text-sm sm:text-base text-royal-400 font-semibold tracking-wide uppercase">Expertise</h2>
                 <p class="mt-2 text-2xl sm:text-3xl leading-8 font-extrabold tracking-tight text-white sm:text-4xl">
-                    Skills & Projects
+                    Skills &amp; Projects
                 </p>
             </div>
 
@@ -462,7 +567,7 @@
                 </div>
 
                 <div class="glass-card rounded-2xl shadow-lg p-6 sm:p-8 hover:border-royal-500/30 transition duration-300">
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-6 text-center border-b border-white/10 pb-4">Tools & Machinery</h3>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-6 text-center border-b border-white/10 pb-4">Tools &amp; Machinery</h3>
                     <div class="flex flex-wrap gap-2 sm:gap-3 justify-center">
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Lathe Machine</span>
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Multi Welding (MIG, TIG and Gas)</span>
@@ -478,8 +583,8 @@
                     <div class="flex flex-wrap gap-2 sm:gap-3 justify-center">
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Project Management</span>
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Technical Report Writing</span>
-                        <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Team Leadership & Event Management</span>
-                        <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Communication & Collaboration</span>
+                        <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Team Leadership &amp; Event Management</span>
+                        <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Communication &amp; Collaboration</span>
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Problem Solving</span>
                         <span class="bg-royal-500/10 text-royal-300 text-xs sm:text-sm font-medium px-3 sm:px-4 py-2 rounded-full border border-royal-500/20">Product Development</span>
                     </div>
@@ -512,13 +617,44 @@
                             </button>
                         </div>
 
-                        <div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-royal-500/20 transition relative overflow-hidden group">
-                            <h4 class="font-bold text-royal-400 mb-1">Autonomous Seed Sowing Machine (AGROBOT)</h4>
-                            <p class="text-sm text-slate-300 mb-4"><span class="bg-emerald-500/20 text-emerald-400 text-xs px-2 py-0.5 rounded mr-2">FYDP</span> Solar-powered autonomous rover utilizing GPS for precise, zero-slip seed placement.</p>
-                            <button onclick="openProjectModal('agrobot')" class="flex items-center gap-2 text-xs font-semibold text-white bg-royal-600 px-3 py-1.5 rounded hover:bg-royal-500 transition relative z-10">
-                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                                View Gallery
-                            </button>
+                        <!-- AGROBOT (FYDP) with Chairman BoG Gold Medal & Hover Glow -->
+                        <div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-gold-400/40 transition relative overflow-hidden group">
+                            <!-- Medal Watermark -->
+                            <div class="absolute bottom-2 right-3 pointer-events-none select-none z-0">
+                                <svg class="w-16 h-16 sm:w-20 sm:h-20 medal-watermark" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Ribbon -->
+                                    <path class="medal-ribbon" d="M18 4H26L32 24H24L18 4Z"/>
+                                    <path class="medal-ribbon" d="M46 4H38L32 24H40L46 4Z"/>
+                                    <path class="medal-ribbon medal-ribbon-accent" d="M22 4H25L31 24H28L22 4Z"/>
+                                    <path class="medal-ribbon medal-ribbon-accent" d="M42 4H39L33 24H36L42 4Z"/>
+                                    <!-- Connector -->
+                                    <rect class="medal-ribbon" x="26" y="23" width="12" height="4" rx="1"/>
+                                    <!-- Medal Disc -->
+                                    <circle class="medal-disc medal-ring" cx="32" cy="43" r="15" stroke="none" stroke-width="2"/>
+                                    <circle class="medal-inner" cx="32" cy="43" r="11" fill="none" stroke-width="1.8" stroke-dasharray="2 1.5"/>
+                                </svg>
+                            </div>
+
+                            <h4 class="font-bold text-royal-400 mb-1 relative z-10">Autonomous Seed Sowing Machine (AGROBOT)</h4>
+                            <p class="text-sm text-slate-300 mb-3 relative z-10"><span class="bg-emerald-500/20 text-emerald-400 text-xs px-2 py-0.5 rounded mr-2">FYDP</span> Solar-powered autonomous rover utilizing GPS for precise, zero-slip seed placement.</p>
+
+                            <div class="mb-4 relative z-10">
+                                <div class="flex items-start gap-2 text-xs sm:text-sm font-semibold text-gold-400">
+                                    <span class="text-lg leading-none">🏅</span>
+                                    <span>Chairman BoG Gold Medal – Best Capstone Project (Batch 2022–26)</span>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-wrap gap-2 relative z-10">
+                                <button onclick="openProjectModal('agrobot')" class="flex items-center gap-2 text-xs font-semibold text-white bg-royal-600 px-3 py-1.5 rounded hover:bg-royal-500 transition">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                                    View Gallery
+                                </button>
+                                <button onclick="openProjectModal('chairmanMedal')" class="flex items-center gap-1.5 text-xs font-semibold text-royal-400 bg-royal-500/10 px-3 py-1.5 rounded border border-royal-500/20 hover:bg-royal-500/20 transition hover:text-white">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path></svg>
+                                    View Certificate
+                                </button>
+                            </div>
                         </div>
 
                         <div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-royal-500/20 transition relative overflow-hidden group">
@@ -541,7 +677,7 @@
                         </div>
 
                         <div class="bg-white/5 rounded-xl p-4 border border-white/5 hover:border-royal-500/20 transition">
-                            <h4 class="font-bold text-royal-400 mb-1">Comparative Thermal Load Analysis & HVAC System Selection</h4>
+                            <h4 class="font-bold text-royal-400 mb-1">Comparative Thermal Load Analysis &amp; HVAC System Selection</h4>
                             <p class="text-sm text-slate-300 mb-4">Data-driven HVAC load analysis using ASHRAE standards and HAP software.</p>
                             <button onclick="openProjectModal('hvacAnalysis')" class="flex items-center gap-2 text-xs font-semibold text-white bg-royal-600 px-3 py-1.5 rounded hover:bg-royal-500 transition relative z-10">
                                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
@@ -576,7 +712,7 @@
                 </div>
 
                 <div class="md:col-span-2 glass-card rounded-2xl shadow-lg p-6 sm:p-8 hover:border-royal-500/30 transition duration-300">
-                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2 text-center">Certifications & Training</h3>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2 text-center">Certifications &amp; Training</h3>
                     <p class="text-center text-xs sm:text-sm text-slate-400 mb-6 italic">(Click to view certificates)</p>
                     
                     <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 max-h-[28rem] overflow-y-auto custom-scrollbar p-2">
@@ -595,7 +731,7 @@
                         
                         <button onclick="openModal('public/certifications/AUTOCAD.jpg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">AUTOCAD</button>
                         
-                        <button onclick="openModal('public/certifications/Drawing.jpg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">Drawing Interpretation (GD&T)</button>
+                        <button onclick="openModal('public/certifications/Drawing.jpg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">Drawing Interpretation (GD&amp;T)</button>
                         
                         <button onclick="openModal('public/certifications/DFMA SW.jpg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">DFMA</button>
                         
@@ -615,7 +751,7 @@
 
                         <button onclick="openModal('public/certifications/Freelancing.jpg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">FREELANCING</button>
                         
-                        <button onclick="openModal('public/certifications/Freelancing Startup.png')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">Freelancing Startup & Innovation</button>
+                        <button onclick="openModal('public/certifications/Freelancing Startup.png')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">Freelancing Startup &amp; Innovation</button>
                         
                         <button onclick="openModal('public/certifications/KSF.jpeg')" class="w-full h-full min-h-[44px] flex items-center justify-center text-center px-3 sm:px-4 py-2 text-xs sm:text-sm font-medium text-slate-200 bg-white/5 border border-white/10 rounded-full hover:border-royal-500 hover:text-white hover:bg-royal-600 transition duration-200">International Kangaroo Linguistic Contest</button>
 
@@ -710,6 +846,14 @@
     <script>
         // Project Media Data
         const projectMedia = {
+            'presidentsMedal': [
+                { type: 'image', src: 'public/Presidents Cert.jpeg' },
+                { type: 'image', src: 'public/Presidents Medal.jpeg' }
+            ],
+            'chairmanMedal': [
+                { type: 'image', src: 'public/Chairman Cert.jpeg' },
+                { type: 'image', src: 'public/Chairman Medal.jpeg' }
+            ],
             'solidworksGallery': [
                 { type: 'image', src: 'public/projects/solidworks/Project_17.png' },
                 { type: 'image', src: 'public/projects/solidworks/Project_17.jpg' },
